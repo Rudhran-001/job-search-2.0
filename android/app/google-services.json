@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "94156221770",
+    "project_id": "orion-job-search",
+    "storage_bucket": "orion-job-search.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94156221770:android:1a68ff22b216fb8106a5b3",
+        "android_client_info": {
+          "package_name": "com.orion.job_search"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "94156221770-gj6ut2c5499bkgpm0bc2c5ak5ggsf6l3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.orion.job_search",
+            "certificate_hash": "6b56fddd6e48b35f7e5764c2b8fdd9f9d32652ca"
+          }
+        },
+        {
+          "client_id": "94156221770-2n8gol15rlnbd66727fok0lp35t9o372.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAEqFBMH2xjxNh4sQW3Wqd3HKjNksHrmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "94156221770-2n8gol15rlnbd66727fok0lp35t9o372.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "94156221770-3lvnlt2587eoh916mljd4hem9k9jqqq3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.jobSearch"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94156221770:android:0209b235e388020d06a5b3",
+        "android_client_info": {
+          "package_name": "com.orion.job_search_2_0"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "94156221770-vejres3oikr2ud7133aqta4s6pk6p7tb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.orion.job_search_2_0",
+            "certificate_hash": "6b56fddd6e48b35f7e5764c2b8fdd9f9d32652ca"
+          }
+        },
+        {
+          "client_id": "94156221770-2n8gol15rlnbd66727fok0lp35t9o372.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAEqFBMH2xjxNh4sQW3Wqd3HKjNksHrmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "94156221770-2n8gol15rlnbd66727fok0lp35t9o372.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "94156221770-3lvnlt2587eoh916mljd4hem9k9jqqq3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.jobSearch"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
